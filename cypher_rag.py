@@ -21,10 +21,10 @@ def setup_neo4j_env():
     Returns the LLM, graph connection, and the prompt template.
     """
     # Neo4j connection details
-    NEO4J_URI = "neo4j+s://1ef00602.databases.neo4j.io"
-    NEO4J_USERNAME = "1ef00602"  
-    NEO4J_PASSWORD = "QqBzgi3Is5zmz14a01Clhi0X9ie5Uhkk7nfiJeULaO0"
-    NEO4J_DATABASE = "1ef00602"
+    NEO4J_URI = "[enter uri here]"
+    NEO4J_USERNAME = "[enter username here]"  
+    NEO4J_PASSWORD = "[enter password here]"
+    NEO4J_DATABASE = "[enter database name here]"
 
     # Define the Cypher generation prompt template with schema instructions and examples.
     template = """

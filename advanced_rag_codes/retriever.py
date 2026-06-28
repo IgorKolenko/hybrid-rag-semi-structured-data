@@ -1,11 +1,17 @@
 # retriever.py
 
 from qdrant_client import QdrantClient
+
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
+
 from llama_index.llms.ollama import Ollama
+
 from llama_index.core import Settings, StorageContext
+
 from llama_index.vector_stores.qdrant import QdrantVectorStore
+
 from llama_index.core.indices.vector_store.base import VectorStoreIndex
+
 from llama_index.core.postprocessor import SentenceTransformerRerank
 
 

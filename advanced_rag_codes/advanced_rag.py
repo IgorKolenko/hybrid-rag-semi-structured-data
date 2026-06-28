@@ -59,6 +59,6 @@ def question_answering(question, retriever):
     return answer
 
 if __name__ == "__main__":
-    retriever = build_retriever_from_existing_qdrant(collection_name="financial-articles-hybrid-fullpayload", payload_text="headline", llm_model="llama3.1")
+    retriever = build_retriever_from_existing_qdrant(collection_name="financial-articles-hybrid-no-content", payload_text="headline", llm_model="llama3.1")
     question = input("Enter a question: ").strip()
     print("QA response:", question_answering(question, retriever))

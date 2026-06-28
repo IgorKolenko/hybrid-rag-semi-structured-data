@@ -1,4 +1,4 @@
-from question_classification import get_question_classification, classification_with_bert
+from question_classification import classification_with_bert
 from cypher_rag import process_question
 import ollama
 from qdrant_search import qdrant_search_articles, qdrant_search_articles_with_filter

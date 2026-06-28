@@ -1,10 +1,2 @@
-data_input/
-data_output/
 __pycache__/
-predictor/
-university_of_notre_dame/
-financial-news-data/
-dickens/
-old_scripts/
-full_question_classifier/model.safetensors
-metadata_content_classifier/model.safetensors
+local_ollama/__pycache__/
